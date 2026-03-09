@@ -14,7 +14,7 @@
 - `ebc792e test: make wiki publisher tests hermetic`
 
 ## Provenance
-- **Generated-At**: `2026-03-09T21:27:58.818414+00:00`
+- **Generated-At**: `2026-03-09T22:27:05.961630+00:00`
 - **Source-SHA**: `273e922cfcf8760045454931066bff19c1da4093`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
