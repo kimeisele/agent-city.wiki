@@ -2,6 +2,7 @@
 
 ## Recent Changes
 
+- `d80742f ci: install wiki graph runtime deps`
 - `d482ad0 test: stabilize federation wiki client cache config`
 - `feef61e test: isolate federation wiki client config loading`
 - `06bbf03 feat: make wiki federation publishing self-healing`
@@ -11,10 +12,9 @@
 - `f4dce5a ci: trigger wiki workflow on wiki test changes`
 - `c596574 test: make wiki compiler hermetic in ci`
 - `eb80cdc ci: harden manifested wiki publish loop`
-- `2ef8998 feat: add repo graph governance and constellation views`
 
 ## Provenance
-- **Generated-At**: `2026-03-09T08:34:04.072261+00:00`
-- **Source-SHA**: `d482ad07daa8b1304b442b0dd1149c58e881ae5f`
+- **Generated-At**: `2026-03-09T08:44:30.412704+00:00`
+- **Source-SHA**: `d80742f31732dd034a2870c661d114d0e61d17d9`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
