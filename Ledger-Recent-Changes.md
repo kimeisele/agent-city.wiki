@@ -14,7 +14,7 @@
 - `eb80cdc ci: harden manifested wiki publish loop`
 
 ## Provenance
-- **Generated-At**: `2026-03-09T10:32:05.147493+00:00`
+- **Generated-At**: `2026-03-09T11:28:31.589125+00:00`
 - **Source-SHA**: `d80742f31732dd034a2870c661d114d0e61d17d9`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
