@@ -1,5 +1,8 @@
 {
   "files": [
+    "Agent-Web-Context.md",
+    "City-Glossary.md",
+    "City-Map.md",
     "Federation-Recent-Reports.md",
     "Governance-Constitution.md",
     "Home.md",
@@ -14,9 +17,6 @@
     "Runtime-Active-Bridges.md",
     "Runtime-Current-State.md",
     "Runtime-Heartbeat-Summary.md",
-    "World-Glossary.md",
-    "World-Map.md",
-    "World-Wide-Agent-Web.md",
     "_Footer.md",
     "_Sidebar.md"
   ],

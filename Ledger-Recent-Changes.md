@@ -1,7 +1,8 @@
-# Recent World Changes
+# Recent City Changes
 
 ## Recent Changes
 
+- `273e922 Repoint city wiki outward to world and internet`
 - `cd23c59 Merge pull request #47 from kimeisele/claude/agent-world-governance-KGwoI`
 - `abedd3b docs: revert steward-agent speculation, mark as unverified`
 - `0fd899b docs: add steward-agent as fifth repo in the ecosystem diagram`
@@ -11,10 +12,9 @@
 - `feef61e test: isolate federation wiki client config loading`
 - `06bbf03 feat: make wiki federation publishing self-healing`
 - `ebc792e test: make wiki publisher tests hermetic`
-- `966d475 ci: split manifest wiki validation steps`
 
 ## Provenance
-- **Generated-At**: `2026-03-09T20:28:06.869046+00:00`
-- **Source-SHA**: `cd23c59438b339bf80beea3ff5d759281e505e79`
+- **Generated-At**: `2026-03-09T21:07:36.903432+00:00`
+- **Source-SHA**: `273e922cfcf8760045454931066bff19c1da4093`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
