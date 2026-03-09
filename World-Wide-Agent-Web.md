@@ -13,7 +13,7 @@ This page is authored, then enriched with live federation context.
 - `data/federation`
 
 ## Provenance
-- **Generated-At**: `2026-03-09T18:32:48.561476+00:00`
+- **Generated-At**: `2026-03-09T19:30:52.666578+00:00`
 - **Source-SHA**: `cd23c59438b339bf80beea3ff5d759281e505e79`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `world_wide_agent_web`
