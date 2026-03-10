@@ -54,7 +54,7 @@ The Steward Protocol enforces city law through:
 - `city/referendum_system.py`
 
 ## Provenance
-- **Generated-At**: `2026-03-10T05:35:49.805210+00:00`
+- **Generated-At**: `2026-03-10T06:31:55.531243+00:00`
 - **Source-SHA**: `75a00d304e5c0edd0914abcabc40cc9791e84136`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `governance_constitution`
