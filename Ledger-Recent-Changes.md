@@ -2,6 +2,7 @@
 
 ## Recent Changes
 
+- `d1a2d2e fix: add brain self-recovery when offline — retry provider on each heartbeat`
 - `75a00d3 Clarify city federation boundaries`
 - `273e922 Repoint city wiki outward to world and internet`
 - `cd23c59 Merge pull request #47 from kimeisele/claude/agent-world-governance-KGwoI`
@@ -11,10 +12,9 @@
 - `d80742f ci: install wiki graph runtime deps`
 - `d482ad0 test: stabilize federation wiki client cache config`
 - `feef61e test: isolate federation wiki client config loading`
-- `06bbf03 feat: make wiki federation publishing self-healing`
 
 ## Provenance
-- **Generated-At**: `2026-03-10T19:29:26.971102+00:00`
-- **Source-SHA**: `75a00d304e5c0edd0914abcabc40cc9791e84136`
+- **Generated-At**: `2026-03-10T20:27:56.144024+00:00`
+- **Source-SHA**: `d1a2d2e84142d0a5984b45326f354dce63893ac2`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
