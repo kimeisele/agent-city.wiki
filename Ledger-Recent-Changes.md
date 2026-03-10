@@ -2,6 +2,7 @@
 
 ## Recent Changes
 
+- `75a00d3 Clarify city federation boundaries`
 - `273e922 Repoint city wiki outward to world and internet`
 - `cd23c59 Merge pull request #47 from kimeisele/claude/agent-world-governance-KGwoI`
 - `abedd3b docs: revert steward-agent speculation, mark as unverified`
@@ -11,10 +12,9 @@
 - `d482ad0 test: stabilize federation wiki client cache config`
 - `feef61e test: isolate federation wiki client config loading`
 - `06bbf03 feat: make wiki federation publishing self-healing`
-- `ebc792e test: make wiki publisher tests hermetic`
 
 ## Provenance
-- **Generated-At**: `2026-03-10T04:51:08.698654+00:00`
-- **Source-SHA**: `273e922cfcf8760045454931066bff19c1da4093`
+- **Generated-At**: `2026-03-10T05:34:46.489178+00:00`
+- **Source-SHA**: `75a00d304e5c0edd0914abcabc40cc9791e84136`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
