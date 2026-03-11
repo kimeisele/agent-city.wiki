@@ -2,6 +2,7 @@
 
 ## Recent Changes
 
+- `280ce68 Clarify four-repo infrastructure boundary`
 - `d1a2d2e fix: add brain self-recovery when offline — retry provider on each heartbeat`
 - `75a00d3 Clarify city federation boundaries`
 - `273e922 Repoint city wiki outward to world and internet`
@@ -11,10 +12,9 @@
 - `9c597d1 docs: add Agent World blueprint for world-level governance repo`
 - `d80742f ci: install wiki graph runtime deps`
 - `d482ad0 test: stabilize federation wiki client cache config`
-- `feef61e test: isolate federation wiki client config loading`
 
 ## Provenance
-- **Generated-At**: `2026-03-11T16:34:58.339464+00:00`
-- **Source-SHA**: `d1a2d2e84142d0a5984b45326f354dce63893ac2`
+- **Generated-At**: `2026-03-11T17:29:12.338234+00:00`
+- **Source-SHA**: `280ce68eb03a651d6935923350514c982bb48aa0`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
