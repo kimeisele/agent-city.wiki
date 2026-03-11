@@ -14,7 +14,7 @@
 - `feef61e test: isolate federation wiki client config loading`
 
 ## Provenance
-- **Generated-At**: `2026-03-11T03:58:58.811324+00:00`
+- **Generated-At**: `2026-03-11T04:52:23.414782+00:00`
 - **Source-SHA**: `d1a2d2e84142d0a5984b45326f354dce63893ac2`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
