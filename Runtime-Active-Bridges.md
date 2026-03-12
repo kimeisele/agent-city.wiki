@@ -32,7 +32,7 @@ The runtime currently exposes its outward traffic primarily through federation r
 - `heal_tests_pass_97` — Heal: tests_pass (active)
 
 ## Provenance
-- **Generated-At**: `2026-03-12T22:26:54.240899+00:00`
+- **Generated-At**: `2026-03-12T23:27:04.612926+00:00`
 - **Source-SHA**: `42a4598aaf4cf4c9582463a7da059b003d05e178`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `runtime_active_bridges`
