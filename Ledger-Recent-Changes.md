@@ -2,6 +2,7 @@
 
 ## Recent Changes
 
+- `0a3824d fix: declare PyGithub and pyyaml in project dependencies`
 - `a8e2e6b fix: dead import + federation onboarding`
 - `42a4598 Revert "steward: federation sync"`
 - `31528bb Revert "steward: federation sync"`
@@ -11,10 +12,9 @@
 - `d1a2d2e fix: add brain self-recovery when offline — retry provider on each heartbeat`
 - `75a00d3 Clarify city federation boundaries`
 - `273e922 Repoint city wiki outward to world and internet`
-- `cd23c59 Merge pull request #47 from kimeisele/claude/agent-world-governance-KGwoI`
 
 ## Provenance
-- **Generated-At**: `2026-03-13T16:28:52.669123+00:00`
-- **Source-SHA**: `a8e2e6b0c108faab7fac21c598c97ecfab2ee028`
+- **Generated-At**: `2026-03-13T17:28:34.499301+00:00`
+- **Source-SHA**: `0a3824d87c908b9d366dffd87250a2a18707c769`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
