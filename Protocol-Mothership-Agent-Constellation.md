@@ -45,7 +45,7 @@ The highest-signal agent nodes currently exposed by the steward-protocol repo gr
 
 
 ## Provenance
-- **Generated-At**: `2026-03-13T00:51:11.827982+00:00`
+- **Generated-At**: `2026-03-13T01:57:14.801226+00:00`
 - **Source-SHA**: `42a4598aaf4cf4c9582463a7da059b003d05e178`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `protocol_mothership_agent_constellation`
