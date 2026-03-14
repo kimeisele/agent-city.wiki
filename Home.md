@@ -38,7 +38,7 @@ Placeholder
 
 <!-- BLOCK:provenance:START -->
 ## Provenance
-- **Generated-At**: `2026-03-14T05:35:17.001409+00:00`
+- **Generated-At**: `2026-03-14T06:30:36.398169+00:00`
 - **Source-SHA**: `0a3824d87c908b9d366dffd87250a2a18707c769`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `home`
