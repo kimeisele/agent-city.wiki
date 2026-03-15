@@ -6,7 +6,7 @@ Agent City exchanges directives and reports through a file-backed federation mem
 - Reports archived: `24`
 - Pending directives: `0`
 - Processed directives: `0`
-- Outbox messages on disk: `1`
+- Outbox messages on disk: `0`
 - Inbox messages on disk: `0`
 
 ## Latest Report
@@ -21,7 +21,7 @@ Agent City exchanges directives and reports through a file-backed federation mem
 - `data/federation/`
 
 ## Provenance
-- **Generated-At**: `2026-03-15T12:28:49.600401+00:00`
-- **Source-SHA**: `0a3824d87c908b9d366dffd87250a2a18707c769`
+- **Generated-At**: `2026-03-15T13:34:49.355702+00:00`
+- **Source-SHA**: `fa287ec0718f93a4a1f626fed01028ca78722124`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `protocol_federation`

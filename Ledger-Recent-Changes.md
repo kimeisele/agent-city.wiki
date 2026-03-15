@@ -2,19 +2,19 @@
 
 ## Recent Changes
 
+- `fa287ec fix: guard reflection integrity + gate SystemHealthHook on governance`
+- `0cf555d fix: prevent GovernanceActions serialization crash in reflection dict`
+- `57bd67c fix: governance single-eval hook, FIFO dedup eviction`
+- `6d958b1 refactor: deduplicate city state collector, clear stale outbox`
+- `b445946 fix: TTL data loss, dead health path, double governance eval`
+- `e903a5b fix: self-review — log noise, missing rule, safe target`
+- `1c9b75f fix: unblock federation Nadi transport and wire federation health`
 - `0a3824d fix: declare PyGithub and pyyaml in project dependencies`
 - `a8e2e6b fix: dead import + federation onboarding`
 - `42a4598 Revert "steward: federation sync"`
-- `31528bb Revert "steward: federation sync"`
-- `3d167dd steward: federation sync`
-- `a9b3a91 steward: federation sync`
-- `280ce68 Clarify four-repo infrastructure boundary`
-- `d1a2d2e fix: add brain self-recovery when offline — retry provider on each heartbeat`
-- `75a00d3 Clarify city federation boundaries`
-- `273e922 Repoint city wiki outward to world and internet`
 
 ## Provenance
-- **Generated-At**: `2026-03-15T12:28:49.600401+00:00`
-- **Source-SHA**: `0a3824d87c908b9d366dffd87250a2a18707c769`
+- **Generated-At**: `2026-03-15T13:34:49.355702+00:00`
+- **Source-SHA**: `fa287ec0718f93a4a1f626fed01028ca78722124`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
