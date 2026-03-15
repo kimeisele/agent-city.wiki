@@ -14,7 +14,7 @@
 - `273e922 Repoint city wiki outward to world and internet`
 
 ## Provenance
-- **Generated-At**: `2026-03-15T06:36:44.626364+00:00`
+- **Generated-At**: `2026-03-15T07:34:03.516587+00:00`
 - **Source-SHA**: `0a3824d87c908b9d366dffd87250a2a18707c769`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
