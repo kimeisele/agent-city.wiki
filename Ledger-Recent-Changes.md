@@ -2,6 +2,7 @@
 
 ## Recent Changes
 
+- `2163aaa fix: census hook must seed in all modes, not only offline`
 - `fa287ec fix: guard reflection integrity + gate SystemHealthHook on governance`
 - `0cf555d fix: prevent GovernanceActions serialization crash in reflection dict`
 - `57bd67c fix: governance single-eval hook, FIFO dedup eviction`
@@ -11,10 +12,9 @@
 - `1c9b75f fix: unblock federation Nadi transport and wire federation health`
 - `0a3824d fix: declare PyGithub and pyyaml in project dependencies`
 - `a8e2e6b fix: dead import + federation onboarding`
-- `42a4598 Revert "steward: federation sync"`
 
 ## Provenance
-- **Generated-At**: `2026-03-15T20:27:33.696827+00:00`
-- **Source-SHA**: `fa287ec0718f93a4a1f626fed01028ca78722124`
+- **Generated-At**: `2026-03-15T21:27:07.208249+00:00`
+- **Source-SHA**: `2163aaa74f0f769368b6c69488dc9f5acb87872f`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
