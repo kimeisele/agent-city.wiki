@@ -14,7 +14,7 @@
 `
 
 ## Provenance
-- **Generated-At**: `2026-03-16T09:41:18.448982+00:00`
+- **Generated-At**: `2026-03-16T10:37:45.413370+00:00`
 - **Source-SHA**: `2163aaa74f0f769368b6c69488dc9f5acb87872f`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `runtime_heartbeat_summary`
