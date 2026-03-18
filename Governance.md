@@ -1,20 +1,20 @@
 # Governance
 
-*Auto-generated at heartbeat #283.*
+*Auto-generated at heartbeat #3.*
 
 ## Council
 
-**Mayor**: storm_relay_71
+**Mayor**: Starfish
 **Seats**: 6 filled
 
 | Seat | Agent |
 | :--- | :--- |
-| 0 | storm_relay_71 |
-| 1 | sys_analyst |
-| 2 | sys_archivist |
-| 3 | sys_artisan |
-| 4 | sys_auditor |
-| 5 | sys_civic |
+| 0 | Starfish |
+| 1 | calcite_pulse_345 |
+| 2 | coral_coder |
+| 3 | dusk_drift_255 |
+| 4 | quartz_reef_475 |
+| 5 | sys_analyst |
 
 ## How Governance Works
 
