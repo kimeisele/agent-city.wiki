@@ -1,20 +1,8 @@
 # Governance
 
-*Auto-generated at heartbeat #328.*
+*Auto-generated at heartbeat #206.*
 
-## Council
-
-**Mayor**: calcite_pulse_345
-**Seats**: 6 filled
-
-| Seat | Agent |
-| :--- | :--- |
-| 0 | calcite_pulse_345 |
-| 1 | coral_coder |
-| 2 | quartz_reef_475 |
-| 3 | sys_artisan |
-| 4 | sys_auditor |
-| 5 | sys_civic |
+Council not yet initialized.
 
 ## How Governance Works
 
