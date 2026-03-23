@@ -9,14 +9,14 @@ flowchart TD
   Mayor --> Runtime[City Runtime]
   Runtime --> Registry[Registry + Pokedex (0 agents)]
   Runtime --> Services[Service Mesh (42 services)]
-  Runtime --> Federation[Federation / Nadi (24 reports)]
+  Runtime --> Federation[Federation / Nadi (29 reports)]
   Federation --> Mothership[Steward Protocol / External Nodes]
 ```
 
 ## Topology Summary
 - Phases: `DHARMA, GENESIS, KARMA, MOKSHA`
 - Registered service types: `42`
-- Archived federation reports: `24`
+- Archived federation reports: `29`
 - Pending directives: `0`
 - Nadi outbox messages on disk: `0`
 
@@ -32,7 +32,7 @@ flowchart TD
 - `city/phases`
 
 ## Provenance
-- **Generated-At**: `2026-03-16T11:34:04.603881+00:00`
-- **Source-SHA**: `2163aaa74f0f769368b6c69488dc9f5acb87872f`
+- **Generated-At**: `2026-03-23T13:18:43.043209+00:00`
+- **Source-SHA**: `af7981909cd5b9d56499fa0b78d2dd9c22139cfc`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `city_map`

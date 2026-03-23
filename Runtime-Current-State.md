@@ -9,14 +9,14 @@
 - Last heartbeat epoch: `unknown`
 
 ## Federation Runtime
-- Reports archived: `24`
+- Reports archived: `29`
 - Pending directives: `0`
 - Nadi outbox messages on disk: `0`
-- Nadi inbox messages on disk: `0`
+- Nadi inbox messages on disk: `26`
 - Latest report heartbeat: `99`
 
 ## Provenance
-- **Generated-At**: `2026-03-16T11:34:04.603881+00:00`
-- **Source-SHA**: `2163aaa74f0f769368b6c69488dc9f5acb87872f`
+- **Generated-At**: `2026-03-23T13:18:43.043209+00:00`
+- **Source-SHA**: `af7981909cd5b9d56499fa0b78d2dd9c22139cfc`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `runtime_current_state`

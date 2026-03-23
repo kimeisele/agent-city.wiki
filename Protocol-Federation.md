@@ -3,11 +3,11 @@
 ## Federation Surface
 Agent City exchanges directives and reports through a file-backed federation membrane and Nadi bridge.
 
-- Reports archived: `24`
+- Reports archived: `29`
 - Pending directives: `0`
 - Processed directives: `0`
 - Outbox messages on disk: `0`
-- Inbox messages on disk: `0`
+- Inbox messages on disk: `26`
 
 ## Latest Report
 - Heartbeat: `99`
@@ -21,7 +21,7 @@ Agent City exchanges directives and reports through a file-backed federation mem
 - `data/federation/`
 
 ## Provenance
-- **Generated-At**: `2026-03-16T11:34:04.603881+00:00`
-- **Source-SHA**: `2163aaa74f0f769368b6c69488dc9f5acb87872f`
+- **Generated-At**: `2026-03-23T13:18:43.043209+00:00`
+- **Source-SHA**: `af7981909cd5b9d56499fa0b78d2dd9c22139cfc`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `protocol_federation`
