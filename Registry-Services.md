@@ -1,6 +1,6 @@
 # Service Registry
 
-Total registered service types: **42**
+Total registered service types: **45**
 
 ## Bridge / Federation-Oriented Services
 - `agent_nadi`
@@ -28,6 +28,7 @@ Total registered service types: **42**
 | `council` | `CityServiceRegistry` key |
 | `daemon` | `CityServiceRegistry` key |
 | `diagnostics` | `CityServiceRegistry` key |
+| `discovery_ledger` | `CityServiceRegistry` key |
 | `discussions` | `CityServiceRegistry` key |
 | `event_bus` | `CityServiceRegistry` key |
 | `executor` | `CityServiceRegistry` key |
@@ -51,12 +52,14 @@ Total registered service types: **42**
 | `reflection` | `CityServiceRegistry` key |
 | `router` | `CityServiceRegistry` key |
 | `sankalpa` | `CityServiceRegistry` key |
+| `signal_composer` | `CityServiceRegistry` key |
+| `signal_state_ledger` | `CityServiceRegistry` key |
 | `spawner` | `CityServiceRegistry` key |
 | `thread_state` | `CityServiceRegistry` key |
 | `wiki_portal` | `CityServiceRegistry` key |
 
 ## Provenance
-- **Generated-At**: `2026-03-24T17:36:30.425022+00:00`
-- **Source-SHA**: `772c88640f7e0ec9c454a30d53521f1fad845226`
+- **Generated-At**: `2026-03-24T18:36:44.925226+00:00`
+- **Source-SHA**: `e6ed50079cdd9ca9fd33056baa9ebac23fa92d67`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `registry_services`
