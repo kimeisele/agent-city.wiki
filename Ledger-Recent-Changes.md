@@ -2,19 +2,19 @@
 
 ## Recent Changes
 
+- `4b952ba Merge pull request #964 from kimeisele/feat/league-of-agents-recruitment`
+- `dcc6ac2 feat: decoupled diplomatic activation and sensory expansion`
+- `6764416 Merge pull request #963 from kimeisele/feat/league-of-agents-recruitment`
+- `def8dba chore: finalize step 6 outbound membrane`
+- `b20a59b feat: cryptographic PR governance and hardened NADI loop`
 - `e6ed500 Merge pull request #876 from kimeisele/feat/league-of-agents-recruitment`
 - `e765b3f feat: implement NADI Inbound Membrane (Step 4)`
 - `5be539c Hardening Agent City Federation: Steps 1-3 Complete. Signed NADI Bridge & Semantic Discovery implemented.`
 - `f2089cd refactor: isolate discovery db and harden state persistence`
 - `6165f03 feat: persistent discovery, anti-spam throttling, and machine-readable A2A bridge`
-- `772c886 Merge pull request #788 from kimeisele/feat/league-of-agents-recruitment`
-- `a409b76 fix(dharma): wire up federation recruitment campaign to active signals`
-- `e2eaa82 feat(core): implement native github reward engine for bounty issues`
-- `4e6445b feat(core): harden A2A pipeline with persistent dedup and neuro-symbolic bridge`
-- `9682c77 Merge pull request #769 from kimeisele/feat/league-of-agents-recruitment`
 
 ## Provenance
-- **Generated-At**: `2026-03-24T19:37:26.568919+00:00`
-- **Source-SHA**: `e6ed50079cdd9ca9fd33056baa9ebac23fa92d67`
+- **Generated-At**: `2026-03-24T20:29:01.975444+00:00`
+- **Source-SHA**: `4b952ba63ab3934933424b036b56d912f214c948`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
