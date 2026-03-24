@@ -14,7 +14,7 @@
 - `db1fa07 refactor: strict ACP parser (no keyword matching)`
 
 ## Provenance
-- **Generated-At**: `2026-03-24T15:42:21.833962+00:00`
+- **Generated-At**: `2026-03-24T16:39:28.408943+00:00`
 - **Source-SHA**: `772c88640f7e0ec9c454a30d53521f1fad845226`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
