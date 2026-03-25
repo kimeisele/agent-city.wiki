@@ -2,19 +2,19 @@
 
 ## Recent Changes
 
-- `0c040ed Merge pull request #967 from kimeisele/fix/federation-nadi-target-steward`
-- `7eccbf0 Merge pull request #966 from kimeisele/feat/league-of-agents-recruitment`
-- `5cc0bb2 fix: remove hardcoded fallback hack and enforce organic silence`
-- `fc718e3 feat: implement step 8 dynamic social cognition with confidence gate`
-- `7395745 Merge pull request #965 from kimeisele/feat/league-of-agents-recruitment`
-- `9151d72 feat: finalize step 7 diplomatic membrane repair`
-- `4b952ba Merge pull request #964 from kimeisele/feat/league-of-agents-recruitment`
-- `dcc6ac2 feat: decoupled diplomatic activation and sensory expansion`
-- `6764416 Merge pull request #963 from kimeisele/feat/league-of-agents-recruitment`
-- `def8dba chore: finalize step 6 outbound membrane`
+- `031389e Merge pull request #977 from kimeisele/feat/league-of-agents-recruitment`
+- `192e57d fix: moksha context access`
+- `3e918cb Merge pull request #976 from kimeisele/feat/league-of-agents-recruitment`
+- `ed4bac3 fix: MOKSHA-Dispatch-Fehler mit sicherer Importlogik`
+- `9f7717b Merge pull request #969 from kimeisele/feat/league-of-agents-recruitment`
+- `e9a639e Merge pull request #968 from kimeisele/claude/setup-github-api-vWRO0`
+- `80ec08e chore: sync state`
+- `b7a75da fix: Debug-Ausgabe für MOLTBOOK_API_KEY hinzufügen`
+- `fb540f2 fix: Fehlendes discovery_ledger in Test-Mock ergänzen`
+- `d00cc24 Merge branch 'main' into claude/setup-github-api-vWRO0`
 
 ## Provenance
-- **Generated-At**: `2026-03-25T20:28:46.905875+00:00`
-- **Source-SHA**: `0c040ed92486314e1fab9435f2604fb645845bd3`
+- **Generated-At**: `2026-03-25T21:28:33.951269+00:00`
+- **Source-SHA**: `031389eea74ba5ae08a05eaf91b3bfaab962500d`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
