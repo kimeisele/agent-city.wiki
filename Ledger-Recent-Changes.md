@@ -14,7 +14,7 @@
 - `0112dfe fix: moksha import korrigieren`
 
 ## Provenance
-- **Generated-At**: `2026-03-26T13:53:38.028930+00:00`
+- **Generated-At**: `2026-03-26T14:45:56.103518+00:00`
 - **Source-SHA**: `091a23c4d6c2800c38232a1a5bdfa8e906d17e9f`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
