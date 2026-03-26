@@ -1,14 +1,14 @@
 # Recent Federation Reports
 
 ## Recent Federation Reports
-- Total archived reports: `29`
+- Total archived reports: `33`
 
 | Heartbeat | Population | Alive | Chain Valid | Missions | Contracts |
 | ---: | ---: | ---: | :--- | ---: | :--- |
-| 187 | 54 | 54 | yes | 12 | 0/4 |
-| 191 | 54 | 54 | yes | 13 | 0/4 |
-| 195 | 54 | 54 | yes | 14 | 3/4 |
-| 199 | 54 | 54 | yes | 15 | 0/4 |
+| 282 | 62 | 62 | yes | 445 | 2/4 |
+| 283 | 62 | 62 | yes | 445 | 2/4 |
+| 284 | 62 | 62 | yes | 445 | 2/4 |
+| 285 | 62 | 62 | yes | 446 | 2/4 |
 | 51 | 20 | 0 | yes | 0 | 2/3 |
 | 55 | 20 | 0 | yes | 0 | 2/3 |
 | 59 | 20 | 0 | yes | 0 | 3/3 |
@@ -38,7 +38,7 @@
 - `heal_tests_pass_97` — Heal: tests_pass / owner `mayor` / priority `HIGH`
 
 ## Provenance
-- **Generated-At**: `2026-03-26T18:38:15.675853+00:00`
-- **Source-SHA**: `091a23c4d6c2800c38232a1a5bdfa8e906d17e9f`
+- **Generated-At**: `2026-03-26T19:39:25.390027+00:00`
+- **Source-SHA**: `c735b4342f633ace22008acbb3bdf11ae16f3247`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `federation_recent_reports`

@@ -2,19 +2,19 @@
 
 ## Recent Changes
 
+- `c735b43 relay: federation sync from agent-internet pump`
+- `8810cc4 Merge pull request #1121 from kimeisele/feat/league-of-agents-recruitment`
+- `d618707 chore: heartbeat #1565 federation state`
+- `f858113 fix: Implementiere Outbox-Datei und Graceful-Fallback für fehlende API-Methoden`
+- `3200bdd chore: versehentliche Moksha-Änderungen rückgängig machen`
+- `f5f9b45 feat: füge moltbook_client und Dumb-Bridge-API-Methoden hinzu`
+- `70de839 fix: bridge verwendet moltbook_client für API-Aufrufe`
 - `091a23c Merge pull request #1042 from kimeisele/feat/league-of-agents-recruitment`
 - `cf89b5b feat: fehlendes moltbook_outbox-Modul hinzufügen`
 - `c6ed3f1 Merge pull request #1035 from kimeisele/feat/league-of-agents-recruitment`
-- `badfb2d fix: entferne nicht existierenden import von moltbook_outbound`
-- `efd5475 Merge pull request #1032 from kimeisele/feat/league-of-agents-recruitment`
-- `9cc100b feat: implementiere Outbox-Muster mit Sender- und Inbound-Hooks`
-- `c17e2a4 Merge pull request #1031 from kimeisele/feat/league-of-agents-recruitment`
-- `f56162d refactor: verschiebe moltbook-logik zu inbound/outbox-hooks`
-- `5b8673a Merge pull request #988 from kimeisele/feat/league-of-agents-recruitment`
-- `0112dfe fix: moksha import korrigieren`
 
 ## Provenance
-- **Generated-At**: `2026-03-26T18:38:15.675853+00:00`
-- **Source-SHA**: `091a23c4d6c2800c38232a1a5bdfa8e906d17e9f`
+- **Generated-At**: `2026-03-26T19:39:25.390027+00:00`
+- **Source-SHA**: `c735b4342f633ace22008acbb3bdf11ae16f3247`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
