@@ -14,7 +14,7 @@
 - `c6ed3f1 Merge pull request #1035 from kimeisele/feat/league-of-agents-recruitment`
 
 ## Provenance
-- **Generated-At**: `2026-03-27T04:59:55.529084+00:00`
+- **Generated-At**: `2026-03-27T05:50:16.258658+00:00`
 - **Source-SHA**: `c735b4342f633ace22008acbb3bdf11ae16f3247`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
