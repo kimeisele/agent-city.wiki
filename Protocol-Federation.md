@@ -21,7 +21,7 @@ Agent City exchanges directives and reports through a file-backed federation mem
 - `data/federation/`
 
 ## Provenance
-- **Generated-At**: `2026-03-28T18:28:20.482338+00:00`
+- **Generated-At**: `2026-03-28T19:27:23.365935+00:00`
 - **Source-SHA**: `268cb9f41bd9d75574fffab71ac48b8368422020`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `protocol_federation`
