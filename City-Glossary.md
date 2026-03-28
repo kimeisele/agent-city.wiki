@@ -9,7 +9,7 @@
 - **Ledger**: the history of manifested city changes.
 
 ## Provenance
-- **Generated-At**: `2026-03-28T05:40:59.553991+00:00`
-- **Source-SHA**: `02ccec13ecbc5d57ed8ea2f99277dd064507d37b`
+- **Generated-At**: `2026-03-28T06:37:04.487917+00:00`
+- **Source-SHA**: `268cb9f41bd9d75574fffab71ac48b8368422020`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `city_glossary`
