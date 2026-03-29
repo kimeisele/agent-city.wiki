@@ -2,6 +2,8 @@
 
 ## Recent Changes
 
+- `945c91b relay: federation sync from agent-internet pump`
+- `26952e0 fix: upgrade pip/setuptools/wheel before dependency installation`
 - `ff930ea feat: add agent_id to federation heartbeat message`
 - `268cb9f fix: add campaign issue dedup to prevent duplicate creations`
 - `02ccec1 fix: Use node_id as source in federation claim and heartbeat`
@@ -10,11 +12,9 @@
 - `70d1ddc feat: NADI Heartbeat-System mit robuster Outbox-Verwaltung`
 - `9af2f3a feat: Füge Relay-Schritt für Federation-Outbox hinzu`
 - `c595787 feat: Heartbeat-Nachrichten serialisierbar machen`
-- `3a89bc4 feat: Implementiere Heartbeat-Übermittlung via NADI Outbox`
-- `c735b43 relay: federation sync from agent-internet pump`
 
 ## Provenance
-- **Generated-At**: `2026-03-29T06:41:48.672863+00:00`
-- **Source-SHA**: `ff930eac81fe00547552e0863b927e68a2a55c88`
+- **Generated-At**: `2026-03-29T07:37:04.515030+00:00`
+- **Source-SHA**: `945c91b21dca35bb5ce777d5c1f51386f0db2fea`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
