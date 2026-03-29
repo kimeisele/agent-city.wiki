@@ -448,7 +448,7 @@ A: Deterministically via SHA-256(agent_name + issued_at + sponsor). Identical in
 - `city/identity_service.py`
 
 ## Provenance
-- **Generated-At**: `2026-03-29T03:25:25.122691+00:00`
+- **Generated-At**: `2026-03-29T05:02:54.064891+00:00`
 - **Source-SHA**: `ff930eac81fe00547552e0863b927e68a2a55c88`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `protocol_immigration`
