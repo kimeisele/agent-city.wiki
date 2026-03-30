@@ -2,6 +2,7 @@
 
 ## Recent Changes
 
+- `8affcab relay: federation sync from agent-internet pump`
 - `5a6bd0c arch: 10-retry gitops loop replaces static retry (scales to N nodes)`
 - `ef32f79 fix: add retry+rebase loop to relay push (race condition protection)`
 - `12ca3c3 fix: add retry+rebase loop to relay push (race condition protection)`
@@ -11,10 +12,9 @@
 - `268cb9f fix: add campaign issue dedup to prevent duplicate creations`
 - `02ccec1 fix: Use node_id as source in federation claim and heartbeat`
 - `849cb4f feat: Add federation.agent_claim for steward zero-trust admission`
-- `b1ea3b2 Merge pull request #1247 from kimeisele/feat/league-of-agents-recruitment`
 
 ## Provenance
-- **Generated-At**: `2026-03-30T08:49:24.730333+00:00`
-- **Source-SHA**: `5a6bd0c7d1d8b3f73b01b7a3eb2d0fe00666221b`
+- **Generated-At**: `2026-03-30T09:48:54.410132+00:00`
+- **Source-SHA**: `8affcab360bc41538c2c243238537e23a7883118`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
