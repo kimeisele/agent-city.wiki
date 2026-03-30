@@ -12,11 +12,11 @@
 - Reports archived: `33`
 - Pending directives: `0`
 - Nadi outbox messages on disk: `0`
-- Nadi inbox messages on disk: `142`
+- Nadi inbox messages on disk: `150`
 - Latest report heartbeat: `99`
 
 ## Provenance
-- **Generated-At**: `2026-03-30T21:30:01.236889+00:00`
-- **Source-SHA**: `87b2b684727e1a268e5879ca288aaf9e847c9510`
+- **Generated-At**: `2026-03-30T22:28:26.539768+00:00`
+- **Source-SHA**: `a60b956e5d13d4b32bec95fbcd888d94938831d0`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `runtime_current_state`
