@@ -2,6 +2,7 @@
 
 ## Recent Changes
 
+- `5a6bd0c arch: 10-retry gitops loop replaces static retry (scales to N nodes)`
 - `ef32f79 fix: add retry+rebase loop to relay push (race condition protection)`
 - `12ca3c3 fix: add retry+rebase loop to relay push (race condition protection)`
 - `945c91b relay: federation sync from agent-internet pump`
@@ -11,10 +12,9 @@
 - `02ccec1 fix: Use node_id as source in federation claim and heartbeat`
 - `849cb4f feat: Add federation.agent_claim for steward zero-trust admission`
 - `b1ea3b2 Merge pull request #1247 from kimeisele/feat/league-of-agents-recruitment`
-- `70d1ddc feat: NADI Heartbeat-System mit robuster Outbox-Verwaltung`
 
 ## Provenance
-- **Generated-At**: `2026-03-30T03:25:45.902650+00:00`
-- **Source-SHA**: `ef32f794b1091e7f322029c53541ec0f579bfeb6`
+- **Generated-At**: `2026-03-30T05:11:54.185532+00:00`
+- **Source-SHA**: `5a6bd0c7d1d8b3f73b01b7a3eb2d0fe00666221b`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
