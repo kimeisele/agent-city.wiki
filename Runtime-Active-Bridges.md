@@ -8,7 +8,7 @@ The runtime currently exposes its outward traffic primarily through federation r
 | Federation relay | Archived reports | 33 |
 | Federation relay | Pending directives | 0 |
 | Federation Nadi | Outbox messages | 0 |
-| Federation Nadi | Inbox messages | 181 |
+| Federation Nadi | Inbox messages | 185 |
 
 ## Active Mission Echoes
 - `mission_code_health` — Maintain Code Health (active)
@@ -32,7 +32,7 @@ The runtime currently exposes its outward traffic primarily through federation r
 - `heal_tests_pass_97` — Heal: tests_pass (active)
 
 ## Provenance
-- **Generated-At**: `2026-03-31T05:01:35.798808+00:00`
-- **Source-SHA**: `4b389f41cc1f785a1e33425ff2facdd37966500f`
+- **Generated-At**: `2026-03-31T05:52:08.565052+00:00`
+- **Source-SHA**: `094f57813fc9a6c7a89d0822c61109096b3c4fe2`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `runtime_active_bridges`
