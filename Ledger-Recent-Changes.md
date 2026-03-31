@@ -2,6 +2,8 @@
 
 ## Recent Changes
 
+- `270abb3 relay: federation sync from agent-internet pump`
+- `b420b3f relay: federation sync from agent-internet pump`
 - `a1f6c9f relay: federation sync from agent-internet pump`
 - `07a6747 relay: federation sync from agent-internet pump`
 - `f9ead62 relay: federation sync from agent-internet pump`
@@ -10,11 +12,9 @@
 - `8d91ceb relay: federation sync from agent-internet pump`
 - `bd90ae5 relay: federation sync from agent-internet pump`
 - `6e5513a relay: federation sync from agent-internet pump`
-- `821bc2a relay: federation sync from agent-internet pump`
-- `da40ed5 relay: federation sync from agent-internet pump`
 
 ## Provenance
-- **Generated-At**: `2026-03-31T18:36:05.972579+00:00`
-- **Source-SHA**: `a1f6c9ff7bb4eae97a8a41befbd341562d8ce7a8`
+- **Generated-At**: `2026-03-31T19:37:40.290738+00:00`
+- **Source-SHA**: `270abb3f60072b03263c119db598d1e5f303a129`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
