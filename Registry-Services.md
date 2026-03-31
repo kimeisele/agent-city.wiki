@@ -59,7 +59,7 @@ Total registered service types: **45**
 | `wiki_portal` | `CityServiceRegistry` key |
 
 ## Provenance
-- **Generated-At**: `2026-03-31T08:39:25.439869+00:00`
-- **Source-SHA**: `959197921ee687b2201f59aedf0ed2e3b57cf019`
+- **Generated-At**: `2026-03-31T09:41:14.948486+00:00`
+- **Source-SHA**: `6707b51ed651548fafa744b43867779c8f87b29d`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `registry_services`
