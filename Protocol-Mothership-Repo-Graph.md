@@ -61,7 +61,7 @@ CONSTRAINTS:
 SCORES:
 
 ## Provenance
-- **Generated-At**: `2026-04-03T06:43:18.815388+00:00`
+- **Generated-At**: `2026-04-03T07:43:00.014678+00:00`
 - **Source-SHA**: `b3250bf6f78459114393ec3129e4acd2c5dcb13b`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `protocol_mothership_repo_graph`
