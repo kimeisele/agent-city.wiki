@@ -14,7 +14,7 @@
 - `a8d4de0 relay: federation sync from agent-internet pump`
 
 ## Provenance
-- **Generated-At**: `2026-04-05T22:27:12.856804+00:00`
+- **Generated-At**: `2026-04-05T23:27:57.086405+00:00`
 - **Source-SHA**: `b3250bf6f78459114393ec3129e4acd2c5dcb13b`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
