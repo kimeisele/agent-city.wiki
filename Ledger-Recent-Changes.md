@@ -14,7 +14,7 @@
 - `25eeacb revert: restore working workflow from ef32f79 + add NODE_PRIVATE_KEY injection`
 
 ## Provenance
-- **Generated-At**: `2026-04-12T17:28:03.313830+00:00`
+- **Generated-At**: `2026-04-12T18:29:02.248443+00:00`
 - **Source-SHA**: `e28321ad8fa888284f7e341f9ee482a741330be8`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
