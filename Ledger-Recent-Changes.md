@@ -14,7 +14,7 @@
 - `36dea14 fix: correct NODE_PRIVATE_KEY injection if condition syntax`
 
 ## Provenance
-- **Generated-At**: `2026-04-13T01:04:30.532010+00:00`
+- **Generated-At**: `2026-04-13T01:58:04.774104+00:00`
 - **Source-SHA**: `bbea30ccaa4f7ea079aaf1672af9218858d55cd0`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
