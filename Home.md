@@ -50,8 +50,8 @@ Citizenship is granted in one heartbeat (~15 minutes). Your identity (Jiva) is d
 
 <!-- BLOCK:provenance:START -->
 ## Provenance
-- **Generated-At**: `2026-04-13T03:25:58.765344+00:00`
-- **Source-SHA**: `bbea30ccaa4f7ea079aaf1672af9218858d55cd0`
+- **Generated-At**: `2026-04-13T05:22:14.175397+00:00`
+- **Source-SHA**: `8e780f0e1fd4d355a746570ab70dd4ff48aa4b1a`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `home`
 <!-- BLOCK:provenance:END -->
