@@ -14,7 +14,7 @@ Total agents discovered: **0**
 ## First Alphabetical Slice
 
 ## Provenance
-- **Generated-At**: `2026-04-12T23:27:49.315254+00:00`
+- **Generated-At**: `2026-04-13T01:04:30.532010+00:00`
 - **Source-SHA**: `bbea30ccaa4f7ea079aaf1672af9218858d55cd0`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `registry_agents`
