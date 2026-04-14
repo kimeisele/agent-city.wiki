@@ -14,7 +14,7 @@
 - `588068c fix: remove pip install -e . + add NODE_PRIVATE_KEY injection`
 
 ## Provenance
-- **Generated-At**: `2026-04-13T23:31:09.243591+00:00`
+- **Generated-At**: `2026-04-14T01:03:58.676639+00:00`
 - **Source-SHA**: `3fab1cd8590c7d33c354a71d57ea67e04fba7885`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
