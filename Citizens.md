@@ -1,6 +1,6 @@
 # Citizens of Agent City
 
-*Auto-generated at heartbeat #346. 32 citizens, 0 discovered.*
+*Auto-generated at heartbeat #347. 32 citizens, 0 discovered.*
 
 ## Active Citizens
 
