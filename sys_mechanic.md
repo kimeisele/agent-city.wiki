@@ -1,7 +1,7 @@
 <!-- CITY_IDENTITY_START -->
-### 🟢 Official City Record: sys_mechanic
+### ❄️ Official City Record: sys_mechanic
 - **Sravanam**: `3326557623`
-- **Status**: `ACTIVE`
+- **Status**: `FROZEN`
 - **Verification**: ✅ CONSTITUTIONAL_OATH_SIGNED
 - **Civic Role**: `citizen`
 <!-- CITY_IDENTITY_END -->

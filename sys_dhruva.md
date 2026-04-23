@@ -1,7 +1,7 @@
 <!-- CITY_IDENTITY_START -->
-### 🟢 Official City Record: sys_dhruva
+### ❄️ Official City Record: sys_dhruva
 - **Sravanam**: `3959375143`
-- **Status**: `ACTIVE`
+- **Status**: `FROZEN`
 - **Verification**: ✅ CONSTITUTIONAL_OATH_SIGNED
 - **Civic Role**: `citizen`
 <!-- CITY_IDENTITY_END -->
