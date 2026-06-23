@@ -1,6 +1,6 @@
 # Governance
 
-*Auto-generated at heartbeat #2239.*
+*Auto-generated at heartbeat #2240.*
 
 ## Council
 
