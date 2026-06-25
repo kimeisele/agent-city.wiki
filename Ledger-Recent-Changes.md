@@ -14,7 +14,7 @@
 - `c005260 fix: Use node_id as source in federation claim and heartbeat`
 
 ## Provenance
-- **Generated-At**: `2026-06-25T05:41:14.184744+00:00`
+- **Generated-At**: `2026-06-25T07:30:01.524966+00:00`
 - **Source-SHA**: `1827bd4e303a6b92ab34128519efd92b395794a4`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
