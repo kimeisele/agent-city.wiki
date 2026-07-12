@@ -20,7 +20,7 @@ later be coordinated through `agent-world`.
 - `data/federation`
 
 ## Provenance
-- **Generated-At**: `2026-07-12T22:07:33.486341+00:00`
+- **Generated-At**: `2026-07-12T23:09:00.557378+00:00`
 - **Source-SHA**: `1827bd4e303a6b92ab34128519efd92b395794a4`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `agent_web_context`
