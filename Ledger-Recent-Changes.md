@@ -2,6 +2,8 @@
 
 ## Recent Changes
 
+- `1f8663d fix(identity): stop minting a throwaway key in _build_federation_nadi`
+- `442afc1 fix(identity): parse NODE_PRIVATE_KEY as JSON blob, not just hex`
 - `05f6089 fix(federation): sign heartbeats with nadi_kit`
 - `1827bd4 fix(federation): bind agent_claim sentinel to public_key digest`
 - `0b6276e fix(federation): align outbound wire format with steward verifier`
@@ -10,11 +12,9 @@
 - `c6d68a3 fix: add retry+rebase loop to relay push (race condition protection)`
 - `d4583a2 relay: federation sync from agent-internet pump`
 - `cb11aa4 fix: upgrade pip/setuptools/wheel before dependency installation`
-- `443cb6d feat: add agent_id to federation heartbeat message`
-- `2d792eb fix: add campaign issue dedup to prevent duplicate creations`
 
 ## Provenance
-- **Generated-At**: `2026-07-13T15:10:59.119567+00:00`
-- **Source-SHA**: `05f608926b2337430e9aaf4e78d4fdd09175bdcc`
+- **Generated-At**: `2026-07-13T17:22:58.814276+00:00`
+- **Source-SHA**: `1f8663d7be25abc929fa1e0dee8fb18fecbc0749`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
