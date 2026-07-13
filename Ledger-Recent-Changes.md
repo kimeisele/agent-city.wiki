@@ -2,6 +2,7 @@
 
 ## Recent Changes
 
+- `05f6089 fix(federation): sign heartbeats with nadi_kit`
 - `1827bd4 fix(federation): bind agent_claim sentinel to public_key digest`
 - `0b6276e fix(federation): align outbound wire format with steward verifier`
 - `d25d80a fix(federation): wire signing + env-based key loading (continuation)`
@@ -11,10 +12,9 @@
 - `cb11aa4 fix: upgrade pip/setuptools/wheel before dependency installation`
 - `443cb6d feat: add agent_id to federation heartbeat message`
 - `2d792eb fix: add campaign issue dedup to prevent duplicate creations`
-- `c005260 fix: Use node_id as source in federation claim and heartbeat`
 
 ## Provenance
-- **Generated-At**: `2026-07-13T07:37:00.615672+00:00`
-- **Source-SHA**: `1827bd4e303a6b92ab34128519efd92b395794a4`
+- **Generated-At**: `2026-07-13T11:28:27.451141+00:00`
+- **Source-SHA**: `05f608926b2337430e9aaf4e78d4fdd09175bdcc`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
