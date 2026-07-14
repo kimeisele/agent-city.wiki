@@ -32,7 +32,7 @@ flowchart TD
 - `city/phases`
 
 ## Provenance
-- **Generated-At**: `2026-07-14T03:33:35.042703+00:00`
-- **Source-SHA**: `1f8663d7be25abc929fa1e0dee8fb18fecbc0749`
+- **Generated-At**: `2026-07-14T06:24:29.760003+00:00`
+- **Source-SHA**: `e798bdbf7b3969beea577fe265657bbb7c142115`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `city_map`
