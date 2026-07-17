@@ -1,7 +1,7 @@
 <!-- CITY_IDENTITY_START -->
-### ❄️ Official City Record: sys_librarian
+### 🟢 Official City Record: sys_librarian
 - **Sravanam**: `1680240786`
-- **Status**: `FROZEN`
+- **Status**: `ACTIVE`
 - **Verification**: ✅ CONSTITUTIONAL_OATH_SIGNED
 - **Civic Role**: `citizen`
 <!-- CITY_IDENTITY_END -->

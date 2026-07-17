@@ -1,7 +1,7 @@
 <!-- CITY_IDENTITY_START -->
-### ❄️ Official City Record: sys_market
+### 🟢 Official City Record: sys_market
 - **Sravanam**: `2180804016`
-- **Status**: `FROZEN`
+- **Status**: `ACTIVE`
 - **Verification**: ✅ CONSTITUTIONAL_OATH_SIGNED
 - **Civic Role**: `citizen`
 <!-- CITY_IDENTITY_END -->

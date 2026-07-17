@@ -1,7 +1,7 @@
 <!-- CITY_IDENTITY_START -->
-### ❄️ Official City Record: sys_pulse
+### 🟢 Official City Record: sys_pulse
 - **Sravanam**: `3447840350`
-- **Status**: `FROZEN`
+- **Status**: `ACTIVE`
 - **Verification**: ✅ CONSTITUTIONAL_OATH_SIGNED
 - **Civic Role**: `citizen`
 <!-- CITY_IDENTITY_END -->

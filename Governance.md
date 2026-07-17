@@ -1,15 +1,20 @@
 # Governance
 
-*Auto-generated at heartbeat #2649.*
+*Auto-generated at heartbeat #0.*
 
 ## Council
 
-**Mayor**: sys_agora
-**Seats**: 1 filled
+**Mayor**: sys_analyst
+**Seats**: 6 filled
 
 | Seat | Agent |
 | :--- | :--- |
-| 0 | sys_agora |
+| 0 | sys_analyst |
+| 1 | sys_archivist |
+| 2 | sys_artisan |
+| 3 | sys_auditor |
+| 4 | sys_civic |
+| 5 | sys_dharma |
 
 ## How Governance Works
 
