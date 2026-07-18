@@ -14,7 +14,7 @@
 - `c6d68a3 fix: add retry+rebase loop to relay push (race condition protection)`
 
 ## Provenance
-- **Generated-At**: `2026-07-18T03:31:35.768365+00:00`
+- **Generated-At**: `2026-07-18T06:18:08.180161+00:00`
 - **Source-SHA**: `e798bdbf7b3969beea577fe265657bbb7c142115`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
