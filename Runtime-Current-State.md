@@ -16,7 +16,7 @@
 - Latest report heartbeat: `99`
 
 ## Provenance
-- **Generated-At**: `2026-07-19T09:42:06.377447+00:00`
-- **Source-SHA**: `9c6770e9ef8982971b8c39e1c21ab2fefacda3da`
+- **Generated-At**: `2026-07-19T10:17:30.238762+00:00`
+- **Source-SHA**: `42b48f820473a71e9205f66531c9698c36bfea1f`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `runtime_current_state`
