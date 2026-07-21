@@ -2,6 +2,8 @@
 
 ## Recent Changes
 
+- `709898f docs(maintenance): recon cli test gate timeouts`
+- `263fe04 docs(maintenance): recon cli test gate timeouts`
 - `42b48f8 docs(maintenance): triage deterministic baseline failures`
 - `36a8885 docs(maintenance): triage deterministic baseline failures`
 - `9c6770e fix(maintenance): align campaign recruitment tests with dynamic config`
@@ -10,11 +12,9 @@
 - `cbf7dbf fix(maintenance): align campaign recruitment tests with dynamic config`
 - `128310d docs(federation): pin Slice 03 merge and smoke evidence`
 - `4504c02 docs(federation): pin slice 03 merge and smoke evidence`
-- `e4682c2 feat(federation): persist target-local READY work item (Slice 03)`
-- `3800e2d docs(federation): review slice 03 ready work item`
 
 ## Provenance
-- **Generated-At**: `2026-07-21T16:41:17.993537+00:00`
-- **Source-SHA**: `42b48f820473a71e9205f66531c9698c36bfea1f`
+- **Generated-At**: `2026-07-21T17:30:42.363843+00:00`
+- **Source-SHA**: `709898f551da65bf8517405ee8011d32831d9dde`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
