@@ -2,6 +2,7 @@
 
 ## Recent Changes
 
+- `8694d81 B1-S3B: Add SHA-bound merge authority and live governance adapters (#2540)`
 - `9e16df3 B1-S3A: Add shadow evidence and merge-readiness evaluation (#2534)`
 - `35ffea2 B1-S2: Add canonical review requests and signed verdict emission (#2503)`
 - `85b892c B1-S1: Add shadow review-governance validation (#2502)`
@@ -11,10 +12,9 @@
 - `bd85725 docs: remove trailing whitespace from review packet`
 - `d1f3b4c docs: narrow A1 to full and bounded policies`
 - `02af994 docs: add A1 plan and slice 04 cross-repo recon`
-- `709898f docs(maintenance): recon cli test gate timeouts`
 
 ## Provenance
-- **Generated-At**: `2026-07-23T14:31:54.435548+00:00`
-- **Source-SHA**: `9e16df3d5891c934568c634e0034c0cb8c40e443`
+- **Generated-At**: `2026-07-23T16:44:25.186303+00:00`
+- **Source-SHA**: `8694d81e545d41de1c113519b9cf54f47846dd9a`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
