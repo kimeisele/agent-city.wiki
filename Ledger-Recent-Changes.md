@@ -2,6 +2,7 @@
 
 ## Recent Changes
 
+- `9e16df3 B1-S3A: Add shadow evidence and merge-readiness evaluation (#2534)`
 - `35ffea2 B1-S2: Add canonical review requests and signed verdict emission (#2503)`
 - `85b892c B1-S1: Add shadow review-governance validation (#2502)`
 - `7235000 Persist ADR-B1 review governance documentation (#2496)`
@@ -11,10 +12,9 @@
 - `d1f3b4c docs: narrow A1 to full and bounded policies`
 - `02af994 docs: add A1 plan and slice 04 cross-repo recon`
 - `709898f docs(maintenance): recon cli test gate timeouts`
-- `263fe04 docs(maintenance): recon cli test gate timeouts`
 
 ## Provenance
-- **Generated-At**: `2026-07-23T03:47:16.882662+00:00`
-- **Source-SHA**: `35ffea24762477465653953047c0c46a833858d4`
+- **Generated-At**: `2026-07-23T05:05:20.221733+00:00`
+- **Source-SHA**: `9e16df3d5891c934568c634e0034c0cb8c40e443`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
