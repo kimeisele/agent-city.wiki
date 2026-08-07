@@ -38,7 +38,7 @@
 - `heal_tests_pass_97` — Heal: tests_pass / owner `mayor` / priority `HIGH`
 
 ## Provenance
-- **Generated-At**: `2026-08-07T05:50:16.856132+00:00`
+- **Generated-At**: `2026-08-07T07:40:59.838562+00:00`
 - **Source-SHA**: `81eb9d8f09790efd87ec1a3043e2c581829180da`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `federation_recent_reports`
