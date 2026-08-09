@@ -2,6 +2,8 @@
 
 ## Recent Changes
 
+- `e01d011 Merge pull request #2716 from kimeisele/repair/run-20260809-layer5-test-contract-reconcile`
+- `4ec0c37 test(layer5): reconcile Phase 5-7 tests with full-MURALI-cycle and explicit ContractInvocation contracts`
 - `1cc173e Merge pull request #2715 from kimeisele/repair/run-20260809-issue-open-test-isolation`
 - `599735f test: isolate issue-open helper test from live GitHub fallback`
 - `89bf10e Merge pull request #2714 from kimeisele/repair/run-20260809-prompt-registry-test-contract`
@@ -10,11 +12,9 @@
 - `c42ffab fix(tests): reconcile ActionVerb vocabulary-count contract to 10 members`
 - `81eb9d8 Merge pull request #2712 from kimeisele/fix/brain-social-strategy-tier`
 - `9eb7f46 fix: give ThoughtKind.SOCIAL_STRATEGY an explicit ModelTier routing entry`
-- `8694d81 B1-S3B: Add SHA-bound merge authority and live governance adapters (#2540)`
-- `9e16df3 B1-S3A: Add shadow evidence and merge-readiness evaluation (#2534)`
 
 ## Provenance
-- **Generated-At**: `2026-08-09T17:47:28.683191+00:00`
-- **Source-SHA**: `1cc173eef57e408a17494b3d13d696dbf4e54edb`
+- **Generated-At**: `2026-08-09T19:00:08.407141+00:00`
+- **Source-SHA**: `e01d011bd563e964afb55901a4ed9474191aec59`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
