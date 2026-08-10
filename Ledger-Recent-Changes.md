@@ -14,7 +14,7 @@
 - `9eb7f46 fix: give ThoughtKind.SOCIAL_STRATEGY an explicit ModelTier routing entry`
 
 ## Provenance
-- **Generated-At**: `2026-08-10T04:53:45.245058+00:00`
+- **Generated-At**: `2026-08-10T06:41:26.144278+00:00`
 - **Source-SHA**: `e01d011bd563e964afb55901a4ed9474191aec59`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
