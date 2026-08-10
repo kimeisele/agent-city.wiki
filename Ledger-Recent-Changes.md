@@ -2,6 +2,8 @@
 
 ## Recent Changes
 
+- `df486b9 Merge pull request #2718 from kimeisele/repair/run-20260810-brainvoice-fact-checking-grounding-gate`
+- `0fddd1b fix(brain): grounding gate for posted Brain/BrainVoice event claims`
 - `a975b7d Merge pull request #2717 from kimeisele/repair/run-20260810-moltbook-outbound-fallback-test`
 - `668260d test(treasury): migrate stale MoltbookOutboundHook fallback test to EventDrivenOutboundHook contract`
 - `e01d011 Merge pull request #2716 from kimeisele/repair/run-20260809-layer5-test-contract-reconcile`
@@ -10,11 +12,9 @@
 - `599735f test: isolate issue-open helper test from live GitHub fallback`
 - `89bf10e Merge pull request #2714 from kimeisele/repair/run-20260809-prompt-registry-test-contract`
 - `2d8db25 test(prompt_registry): reconcile singleton builder-count contract to 7 builders`
-- `c1fc768 Merge pull request #2713 from kimeisele/repair/run-20260809-actionverb-test-contract`
-- `c42ffab fix(tests): reconcile ActionVerb vocabulary-count contract to 10 members`
 
 ## Provenance
-- **Generated-At**: `2026-08-10T18:03:30.199575+00:00`
-- **Source-SHA**: `a975b7da810b22587efd826411d08fb7d4b7d36b`
+- **Generated-At**: `2026-08-10T19:16:27.001561+00:00`
+- **Source-SHA**: `df486b90dfe95376a5b5e4ed4c6924a8e7efeb57`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
