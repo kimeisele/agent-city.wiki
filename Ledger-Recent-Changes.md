@@ -14,7 +14,7 @@
 - `2d8db25 test(prompt_registry): reconcile singleton builder-count contract to 7 builders`
 
 ## Provenance
-- **Generated-At**: `2026-08-11T07:37:22.055185+00:00`
+- **Generated-At**: `2026-08-11T09:13:16.541422+00:00`
 - **Source-SHA**: `df486b90dfe95376a5b5e4ed4c6924a8e7efeb57`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
