@@ -26,12 +26,12 @@ The highest-signal agent nodes currently exposed by the steward-protocol repo gr
 - `civic` -[overrides]-> `lens`
 
 ### `herald`
-- `herald` -[handles]-> `moltbook_platform`
 - `herald` -[overrides]-> `artisan`
 - `herald` -[overrides]-> `engineer`
 - `herald` -[overrides]-> `science`
 - `herald` -[overrides]-> `lens`
 - `herald` -[overrides]-> `forum`
+- `herald` -[overrides]-> `pulse`
 
 ### `science`
 - `science` -[handles]-> `concept_research`
@@ -45,7 +45,7 @@ The highest-signal agent nodes currently exposed by the steward-protocol repo gr
 
 
 ## Provenance
-- **Generated-At**: `2026-08-13T21:03:01.532383+00:00`
+- **Generated-At**: `2026-08-13T22:02:51.369561+00:00`
 - **Source-SHA**: `f210303f107a7f80720b76327d572611de7282fe`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `protocol_mothership_agent_constellation`
