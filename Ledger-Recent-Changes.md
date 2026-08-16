@@ -14,7 +14,7 @@
 - `599735f test: isolate issue-open helper test from live GitHub fallback`
 
 ## Provenance
-- **Generated-At**: `2026-08-16T03:59:06.732068+00:00`
+- **Generated-At**: `2026-08-16T04:50:02.736439+00:00`
 - **Source-SHA**: `f210303f107a7f80720b76327d572611de7282fe`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
