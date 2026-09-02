@@ -50,7 +50,7 @@ CONSTRAINTS:
 SCORES:
 
 ## Provenance
-- **Generated-At**: `2026-09-02T09:37:46.912670+00:00`
+- **Generated-At**: `2026-09-02T14:29:32.076952+00:00`
 - **Source-SHA**: `2120e2a6b61e8c520bbb44cc364a17fccf6635cb`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `protocol_mothership_governance_map`
