@@ -14,7 +14,7 @@
 - `668260d test(treasury): migrate stale MoltbookOutboundHook fallback test to EventDrivenOutboundHook contract`
 
 ## Provenance
-- **Generated-At**: `2026-09-22T00:07:35.801703+00:00`
+- **Generated-At**: `2026-09-22T04:56:51.091544+00:00`
 - **Source-SHA**: `2120e2a6b61e8c520bbb44cc364a17fccf6635cb`
 - **Origin-ID**: `city://agent-city`
 - **Page-ID**: `ledger_recent_changes`
